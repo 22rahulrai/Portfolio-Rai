@@ -12,10 +12,14 @@ import firstTestimonial from './Tars Ken.webp';
 import secondTestimonial from './image.webp';
 import thirdTestimonial from './third testimonial.webp';
 import Homehaven from './Home-Haven.png';
+import Appvirality from './appvirality.png';
 import python_project from './python-project.png';
 import snake_ladder from './snake-ladder.png';
 
 // Tech group
+import iis from "./tech/iis.png";
+import angular from "./tech/angular.svg";
+import postgresql from "./tech/postgresql.svg";
 import Csharp from "./tech/csharp.svg";
 import java from "./tech/java.png";
 import python from "./tech/python.png";
@@ -54,10 +58,14 @@ export {
   secondTestimonial,
   thirdTestimonial,
   Homehaven,
+  Appvirality,
   python_project,
   snake_ladder,
 
   // Tech group
+  iis,
+  angular,
+  postgresql,
   Csharp,
   java,
   python,

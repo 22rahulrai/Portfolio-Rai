@@ -21,8 +21,8 @@ const Hero = () => {
             Hi, I'm <span className='text-[#915EFF]'>Rahul Rai</span>
           </h1>
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            I develop modern, user <br/>
-            interfaces and web applications
+            I build & ship production-grade <br/>
+            software across .NET, MERN & SDKs
           </p>
         </div>
       </div>
