@@ -76,13 +76,15 @@ const About = () => {
         like React, Node.js, . I'm a quick learner and collaborate closely with clients to create efficient, 
         scalable, and user-friendly solutions that solve real-world problems. Let's work together to bring your ideas to life! */}
 
-        I’m a passionate and skilled software developer with expertise in C#, .NET, JavaScript, and frameworks like React and Node.js.
-        I have a solid foundation in object-oriented programming (OOP), design patterns, solid principles, with practical 
-        experience in both backend and frontend development.
+        I’m a Software Engineer with hands-on production experience at Outplay, where I own end-to-end development
+        and deployment across two products — AppVirality and GrowthScore. My core stack is C# / ASP.NET Core on the
+        backend, with Angular and JavaScript on the frontend, and I’ve shipped features spanning REST APIs, multi-platform
+        SDKs (Web, Android, iOS), admin dashboards, automated CRON services, and IIS deployments.
         <br/><br/>
-        I’m a quick learner who believes in writing clean, maintainable code and continuously improving through learning. 
-        I enjoy collaborating with teams and clients to build efficient, scalable, and user-centric solutions that solve 
-        real-world problems. Whether it’s creating robust APIs, intuitive user interfaces, or full-stack applications, I focus on delivering value and turning ideas into impactful digital products.
+        I care deeply about writing clean, maintainable code and building systems that are reliable in production —
+        not just in demos. I’ve recovered critical legacy pipelines, architected multi-language localization engines,
+        and built cross-platform integrations from the ground up. I thrive in full ownership environments where I can
+        take a feature from design to deployment.
       </p>
 
       <div className="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-items-center gap-10">

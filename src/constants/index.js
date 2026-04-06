@@ -11,6 +11,7 @@ import {
   gearXpert,
   Homehaven,
   python_project,
+  Appvirality,
   snake_ladder,
 
 
@@ -18,9 +19,10 @@ import {
   express,
   aws,
   mui,
-
   Csharp,
-
+  angular,
+  iis,
+  postgresql,
   git,
   html,
   javascript,
@@ -42,6 +44,7 @@ import {
 
 // Import brigelabz logo separately
 import bridge_logo from "../assets/company/company_logo.png";
+import outplay_logo from "../assets/company/outplay-icon.svg";
 
 import portfolio from '../assets/proj1.webp';
 
@@ -120,14 +123,20 @@ const technologies = [
     icon: express,
   },
   {
+    name:"Angular",
+    icon: angular,
+  },
+  {
     name: "dotnet",
     icon: dotnet,
   },
-
-
   {
     name: "Csharp",
     icon: Csharp,
+  },
+  {
+    name: "IIS",
+    icon: iis,
   },
   {
     name: "java",
@@ -152,7 +161,10 @@ const technologies = [
     name: "MS SQL Server",
     icon: ms_sql_server,
   },
-
+  {
+    name: "PostgreSQL",
+    icon: postgresql,
+  },
   {
     name: "git",
     icon: git,
@@ -192,17 +204,30 @@ const technologies = [
 
 const experiences = [
   {
-    title: "Software Developer Engineer",
+    title: "Associate Software Engineer - Trainee",
+    company_name: "Outplay",
+    icon: outplay_logo,
+    iconBg: "#383E56",
+    date: "July 2025 – Mar 2026",
+    points: [
+      "Architected and implemented a multi-language localization engine across Web, Android, and iOS SDKs, supporting dynamic UI rendering based on LanguageCode with an automated English fallback — enabling the product to serve international markets.",
+      "Developed a cross-platform URL validation feature covering the database layer, SDK-compatible REST APIs, and a comprehensive admin dashboard to streamline moderation of user-submitted referral content across AppVirality.",
+      "Engineered an iframe-compatible web interface to bridge the gap between existing Web SDKs and mobile platforms, enabling seamless integration for mobile apps using dynamic parameter-based rendering.",
+      "Built a robust automated scheduling service using .NET CRON jobs to process GrowthScore contacts every 5 minutes, ensuring high-reliability, time-sensitive delivery of NPS surveys.",
+      "Spearheaded recovery of a critical legacy codebase, diagnosing and resolving service failures that had halted the pipeline; successfully stabilized the system and restored the development workflow.",
+    ],
+  },
+  {
+    title: "Software Engineer - Intern",
     company_name: "BridgeLabz Solutions Pvt Ltd",
     icon: bridge_logo,
     iconBg: "#383E56",
-    date: "Feb 2025 - Apr 2025",
+    date: "Feb 2025 – Apr 2025",
     points: [
-      "Participating in a comprehensive .NET training program focused on building web applications using C# and ASP.NET Core.",
-      "Learning and applying industry-standard best practices for modern .NET development.",
-      "Collaborating with a team of fellows on small-scale coding projects and real-world challenges to build teamwork and problem-solving skills.",
-      "Engaging in weekly code reviews and feedback sessions to enhance code quality and programming techniques.",
-      "Improving understanding of clean code principles, design patterns, and professional software development workflows.",
+      "Completed an intensive .NET Fullstack Fellowship, building scalable web applications using C#, ASP.NET Core, and Entity Framework with MS SQL Server.",
+      "Designed and integrated RESTful APIs with proper database normalization, stored procedures, and query optimization to ensure data integrity and performance.",
+      "Applied SOLID principles and clean architecture patterns across projects, reinforced through rigorous code reviews and Git-based collaboration.",
+      "Practiced Agile development methodologies across the full development lifecycle, shipping features iteratively with a team of fellow engineers.",
     ],
   },
 ];
@@ -319,21 +344,35 @@ const projects = [
       " A simple, interactive two-player Snakes & Ladders game for the console, built with C# and .NET 8. Play head-to-head, roll the dice, and race to 100!",
     tags: [
       {
-        name: "c#",
+        name: "csharp",
         color: "blue-text-gradient",
       },
       {
-        name: "dotnet",
+        name: ".net",
         color: "green-text-gradient",
-      },
-      {
-        name: "console",
-        color: "pink-text-gradient",
       },
     ],
     image: snake_ladder, // Using your existing logo as a placeholder
     source_code_link: "https://github.com/22rahulrai/Console-Snakes-Ladders-2player",
     // deployment_link: "https://github.com/22rahulrai/Console-Snakes-Ladders-2player",
+  },
+  {
+    name: "AppVirality Web Referral",
+    description:
+      "A project showcasing the integration of AppVirality’s Web Referral system and its all features using Web-SDK in real-time",
+    tags: [
+      {
+        name: "web-sdk",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "javascript",
+        color: "white-text-gradient",
+      },
+    ],
+    image: Appvirality,
+    source_code_link: "https://github.com/22rahulrai/Appvirality-dummy",
+    deployment_link: "https://22rahulrai.github.io/Appvirality-dummy/",
   },
 
 ];
