@@ -76,15 +76,15 @@ const About = () => {
         like React, Node.js, . I'm a quick learner and collaborate closely with clients to create efficient, 
         scalable, and user-friendly solutions that solve real-world problems. Let's work together to bring your ideas to life! */}
 
-        I’m a Software Engineer with hands-on production experience at Outplay, where I own end-to-end development
-        and deployment across two products — AppVirality and GrowthScore. My core stack is C# / ASP.NET Core on the
-        backend, with Angular and JavaScript on the frontend, and I’ve shipped features spanning REST APIs, multi-platform
-        SDKs (Web, Android, iOS), admin dashboards, automated CRON services, and IIS deployments.
+        I’m a .NET developer and the sole developer of two live SaaS products at Outplay: AppVirality, a referral
+        platform, and GrowthScore, an NPS and customer feedback platform. I work across the full stack with C#,
+        ASP.NET MVC / Web API, Entity Framework and SQL Server, plus Razor, JavaScript and Astro on the frontend.
         <br/><br/>
-        I care deeply about writing clean, maintainable code and building systems that are reliable in production —
-        not just in demos. I’ve recovered critical legacy pipelines, architected multi-language localization engines,
-        and built cross-platform integrations from the ground up. I thrive in full ownership environments where I can
-        take a feature from design to deployment.
+        Recently I shipped GrowthScore’s Shopify app, with a thank-you page extension that shows an NPS widget right after
+        checkout, and AppVirality’s Shopify app, with a theme extension that brings referrals to the storefront. I also
+        built an order ratings product covered by 61 unit and 114 smoke tests, and worked with DevOps to move both
+        products to a new AWS account with zero data loss. Outside work I build open-source tools like Tidybyte, a
+        Windows disk cleaner in C#.
       </p>
 
       <div className="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-items-center gap-10">
