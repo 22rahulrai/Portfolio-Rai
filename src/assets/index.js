@@ -15,6 +15,8 @@ import Homehaven from './Home-Haven.png';
 import Appvirality from './appvirality.png';
 import python_project from './python-project.png';
 import snake_ladder from './snake-ladder.png';
+import simple_explainer from './simple-explainer.svg';
+import tidybyte from './tidybyte.svg';
 
 // Tech group
 import iis from "./tech/iis.png";
@@ -31,6 +33,17 @@ import express from './tech/express.png';
 import git from "./tech/git.png";
 import html from "./tech/html.png";
 import javascript from "./tech/javascript.png";
+import typescript from "./tech/typescript.png";
+import nextjs from "./tech/nextjs.svg";
+import astro from "./tech/astro.svg";
+import redis from "./tech/redis.svg";
+import nginx from "./tech/nginx.svg";
+import gitlab from "./tech/gitlab.svg";
+import postman from "./tech/postman.svg";
+import aws_ses from "./tech/aws-ses.svg";
+import webhooks from "./tech/webhooks.svg";
+import razor from "./tech/razor.svg";
+import entity_framework from "./tech/entity-framework.svg";
 import mongodb from "./tech/mongodb.png";
 import mui from './tech/mui.png';
 import mysql from './tech/mysql.png';
@@ -61,6 +74,8 @@ export {
   Appvirality,
   python_project,
   snake_ladder,
+  simple_explainer,
+  tidybyte,
 
   // Tech group
   iis,
@@ -77,6 +92,17 @@ export {
   git,
   html,
   javascript,
+  typescript,
+  nextjs,
+  astro,
+  redis,
+  nginx,
+  gitlab,
+  postman,
+  aws_ses,
+  webhooks,
+  razor,
+  entity_framework,
   mongodb,
   mui,
   mysql,

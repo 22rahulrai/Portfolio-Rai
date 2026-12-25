@@ -84,6 +84,13 @@ const Contact = () => {
       >
         <p className={styles.sectionSubText}>Get in touch</p>
         <h3 className={styles.sectionHeadText}>Contact.</h3>
+        <p className='mt-4 text-secondary text-[16px]'>
+          Email me at{" "}
+          <a href='mailto:jrahulrai@gmail.com' className='text-white underline underline-offset-4 break-words'>
+            jrahulrai@gmail.com
+          </a>{" "}
+          or use the form below.
+        </p>
 
         <form
           ref={formRef}

@@ -13,6 +13,19 @@ import {
   python_project,
   Appvirality,
   snake_ladder,
+  simple_explainer,
+  tidybyte,
+  typescript,
+  nextjs,
+  astro,
+  redis,
+  nginx,
+  gitlab,
+  postman,
+  aws_ses,
+  webhooks,
+  razor,
+  entity_framework,
 
 
   mysql,
@@ -103,23 +116,35 @@ const technologies = [
     icon: javascript,
   },
   {
-    name: "React JS",
+    name: "TypeScript",
+    icon: typescript,
+  },
+  {
+    name: "React",
     icon: reactjs,
+  },
+  {
+    name: "Next.js",
+    icon: nextjs,
+  },
+  {
+    name: "Astro",
+    icon: astro,
   },
   {
     name: "Tailwind CSS",
     icon: tailwind,
   },
   {
-    name: "Material Ui",
+    name: "Material UI",
     icon: mui,
   },
   {
-    name: "Node JS",
+    name: "Node.js",
     icon: nodejs,
   },
   {
-    name: "Express Js",
+    name: "Express.js",
     icon: express,
   },
   {
@@ -127,11 +152,23 @@ const technologies = [
     icon: angular,
   },
   {
-    name: "dotnet",
+    name: ".NET",
     icon: dotnet,
   },
   {
-    name: "Csharp",
+    name: "ASP.NET MVC / Web API",
+    icon: dotnet,
+  },
+  {
+    name: "Razor Views",
+    icon: razor,
+  },
+  {
+    name: "Entity Framework",
+    icon: entity_framework,
+  },
+  {
+    name: "C#",
     icon: Csharp,
   },
   {
@@ -139,11 +176,15 @@ const technologies = [
     icon: iis,
   },
   {
-    name: "java",
+    name: "nginx",
+    icon: nginx,
+  },
+  {
+    name: "Java",
     icon: java,
   },
   {
-    name: "python",
+    name: "Python",
     icon: python,
   },
 
@@ -154,7 +195,7 @@ const technologies = [
     icon: mongodb,
   },
   {
-    name: "MySql",
+    name: "MySQL",
     icon: mysql,
   },
   {
@@ -166,12 +207,32 @@ const technologies = [
     icon: postgresql,
   },
   {
-    name: "git",
+    name: "Redis",
+    icon: redis,
+  },
+  {
+    name: "Git",
     icon: git,
+  },
+  {
+    name: "GitLab",
+    icon: gitlab,
+  },
+  {
+    name: "Postman",
+    icon: postman,
   },
   {
     name: "AWS",
     icon: aws,
+  },
+  {
+    name: "AWS SES",
+    icon: aws_ses,
+  },
+  {
+    name: "Webhooks",
+    icon: webhooks,
   },
 
 
@@ -202,19 +263,31 @@ const technologies = [
 
 ];
 
+// Concepts with no official logo; shown as one line under the logos
+const coreSkills = [
+  "REST APIs",
+  "LINQ",
+  "Stored Procedures",
+  "Unit Testing",
+  "OOP",
+  "SOLID",
+];
+
 const experiences = [
   {
-    title: "Associate Software Engineer - Trainee",
-    company_name: "Outplay",
+    title: "Associate Software Engineer",
+    company_name: "Outplay | AppVirality & GrowthScore",
     icon: outplay_logo,
-    iconBg: "#383E56",
-    date: "July 2025 – Mar 2026",
+    iconBg: "#ffffff",
+    date: "July 2025 – Present",
     points: [
-      "Architected and implemented a multi-language localization engine across Web, Android, and iOS SDKs, supporting dynamic UI rendering based on LanguageCode with an automated English fallback — enabling the product to serve international markets.",
-      "Developed a cross-platform URL validation feature covering the database layer, SDK-compatible REST APIs, and a comprehensive admin dashboard to streamline moderation of user-submitted referral content across AppVirality.",
-      "Engineered an iframe-compatible web interface to bridge the gap between existing Web SDKs and mobile platforms, enabling seamless integration for mobile apps using dynamic parameter-based rendering.",
-      "Built a robust automated scheduling service using .NET CRON jobs to process GrowthScore contacts every 5 minutes, ensuring high-reliability, time-sensitive delivery of NPS surveys.",
-      "Spearheaded recovery of a critical legacy codebase, diagnosing and resolving service failures that had halted the pipeline; successfully stabilized the system and restored the development workflow.",
+      "Sole developer for two production SaaS products, AppVirality (referral platform) and GrowthScore (NPS/feedback platform), built on C#, ASP.NET MVC/Web API, EF6 and SQL Server.",
+      "Migrated both products’ production (SQL Server databases, Redis, AWS SES email and DNS) to a new AWS account and region with DevOps, with zero data loss and minimal downtime.",
+      "Built GrowthScore’s Order Ratings product for a delivery platform: headless REST APIs with server-to-server auth, a running-average rating engine, bulk seeding for up to 10k merchants and an analytics dashboard, covered by 61 unit and 114 smoke tests.",
+      "Designed and shipped 7 public Partner Analytics REST endpoints with API/private-key auth, per-tenant scoping, throttling and pagination; passed 12/12 live contract tests.",
+      "Built GrowthScore’s Connect Campaign module end-to-end: EF6 migrations, 18 REST endpoints, CSV contact import, tokenized AMP/web forms, a background email send queue and webhooks.",
+      "Built an interactive Google AMP email system that lets prospects answer pre-meeting questionnaires directly inside Gmail; used across 1,800+ emails to enterprise accounts.",
+      "Migrated 3 WordPress sites (developer docs, 115-post blog, 52-article help desk) to static Astro with Node.js migration pipelines, 1:1 URLs, 301 redirects and automated tests.",
     ],
   },
   {
@@ -263,9 +336,53 @@ const testimonials = [
 
 const projects = [
   {
+    name: "Tidybyte",
+    description:
+      "A free, open-source disk cleaner for Windows, built with C#, .NET 10 and WPF. It shows what is filling your drive and clears the safe parts in one click. Works fully offline, and nothing is deleted until you choose.",
+    tags: [
+      {
+        name: "csharp",
+        color: "blue-text-gradient",
+      },
+      {
+        name: ".net",
+        color: "green-text-gradient",
+      },
+      {
+        name: "wpf",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: tidybyte,
+    source_code_link: "https://github.com/22rahulrai/Tidybyte",
+    deployment_link: "https://github.com/22rahulrai/Tidybyte/releases/latest",
+  },
+  {
+    name: "Simple Explainer",
+    description:
+      "An open-source (MIT) Claude Code skill that explains code, errors and architecture in plain language, with a distinct format for each. It activates automatically on relevant questions and installs as a plugin.",
+    tags: [
+      {
+        name: "claude-code",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "plugin",
+        color: "green-text-gradient",
+      },
+      {
+        name: "markdown",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: simple_explainer,
+    source_code_link: "https://github.com/22rahulrai/simple-explainer",
+    deployment_link: "",
+  },
+  {
     name: "Home Haven",
     description:
-      "Home Haven is a web application that allows listing and booking rental properties. Users can list their spaces, while others can seamlessly browse, explore, and book accommodations with ease.",
+      "A full-stack MERN property booking platform where users can list their own places and book others, with REST APIs on Node.js/Express and MongoDB for storage.",
     tags: [
       {
         name: "react",
@@ -286,7 +403,7 @@ const projects = [
     ],
     image: Homehaven,
     source_code_link: "https://github.com/22rahulrai/Home-Haven",
-    deployment_link: "https://home-haven-nu.vercel.app/",
+    deployment_link: "", // demo hidden while the Render backend is down: https://home-haven-nu.vercel.app/
   },
   {
     name: "True Face",
@@ -337,25 +454,25 @@ const projects = [
     deployment_link: "https://algorithm-visualizer-tau-steel.vercel.app/",
   },
 
-  // in future i will add this project
-  {
-    name: "Snake-Ladder Game",
-    description:
-      " A simple, interactive two-player Snakes & Ladders game for the console, built with C# and .NET 8. Play head-to-head, roll the dice, and race to 100!",
-    tags: [
-      {
-        name: "csharp",
-        color: "blue-text-gradient",
-      },
-      {
-        name: ".net",
-        color: "green-text-gradient",
-      },
-    ],
-    image: snake_ladder, // Using your existing logo as a placeholder
-    source_code_link: "https://github.com/22rahulrai/Console-Snakes-Ladders-2player",
-    // deployment_link: "https://github.com/22rahulrai/Console-Snakes-Ladders-2player",
-  },
+  // // in future i will add this project
+  // {
+  //   name: "Snake-Ladder Game",
+  //   description:
+  //     " A simple, interactive two-player Snakes & Ladders game for the console, built with C# and .NET 8. Play head-to-head, roll the dice, and race to 100!",
+  //   tags: [
+  //     {
+  //       name: "csharp",
+  //       color: "blue-text-gradient",
+  //     },
+  //     {
+  //       name: ".net",
+  //       color: "green-text-gradient",
+  //     },
+  //   ],
+  //   image: snake_ladder, // Using your existing logo as a placeholder
+  //   source_code_link: "https://github.com/22rahulrai/Console-Snakes-Ladders-2player",
+  //   // deployment_link: "https://github.com/22rahulrai/Console-Snakes-Ladders-2player",
+  // },
   {
     name: "AppVirality Web Referral",
     description:
@@ -377,4 +494,4 @@ const projects = [
 
 ];
 
-export { services, technologies, experiences, testimonials, projects, portfolio };
+export { services, technologies, coreSkills, experiences, testimonials, projects, portfolio };

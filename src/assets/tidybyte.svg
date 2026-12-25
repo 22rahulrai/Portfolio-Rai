@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" font-family="Segoe UI, Arial, sans-serif">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1f4d"/><stop offset="1" stop-color="#090b1f"/></linearGradient>
+  <linearGradient id="l" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a9b0ff"/><stop offset="1" stop-color="#7583f5"/></linearGradient></defs>
+  <rect width="720" height="460" fill="url(#b)"/>
+  <g transform="translate(275 70) scale(.332)"><rect width="512" height="512" rx="128" fill="url(#l)"/><circle cx="256" cy="256" r="152" fill="#0e122d"/><path d="M256 256V104a152 152 0 0 1 152 152z" fill="#6b73bf"/><circle cx="256" cy="256" r="36" fill="#8f99fa"/></g>
+  <text x="360" y="320" font-size="58" font-weight="700" fill="#fff" text-anchor="middle">Tidybyte</text>
+  <text x="360" y="368" font-size="27" fill="#b9bff5" text-anchor="middle">Free, offline disk cleaner for Windows</text>
+</svg>

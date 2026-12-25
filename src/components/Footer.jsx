@@ -1,5 +1,5 @@
 import React from "react";
-import { FaHackerrank, FaGithub, FaLinkedin, FaCode } from "react-icons/fa6";
+import { FaHackerrank, FaGithub, FaLinkedin, FaCode, FaEnvelope } from "react-icons/fa6";
 
 const Footer = () => {
   return (
@@ -27,6 +27,9 @@ const Footer = () => {
         rel="noopener noreferrer"
       >
         <FaCode size={24} />
+      </a>
+      <a href="mailto:jrahulrai@gmail.com" aria-label="Email Rahul Rai">
+        <FaEnvelope size={24} />
       </a>
 
     </footer>
